@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pillar Bank - Your trusted financial partner">
+    <title>Pillar Bank</title>
+
+    <!-- Google Fonts: Raleway -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Top Alert Bar -->
+    <div class="top-alert-bar py-2 text-white overflow-hidden bg-navy">
+        <div class="container d-flex align-items-center">
+            <svg class="alert-icon me-2 flex-shrink-0 z-int-1 position-relative" xmlns="http://www.w3.org/2000/svg"
+                width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f0ad4e" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z">
+                </path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+            <div class="marquee-wrapper flex-grow-1 overflow-hidden" style="position: relative;">
+                <div class="marquee-content d-inline-block text-nowrap alert-text">
+                    "Stay Alert! Fraudsters may contact you via phone, SMS, or social media. Do not click suspicious
+                    links or share sensitive information."
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white main-navbar py-3 shadow-sm">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand d-flex flex-column align-items-center hover-link" href="index.html">
+                <svg width="60" height="40" viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 0 L10 25 L90 25 Z" fill="#cfab59" />
+                    <rect x="15" y="27" width="70" height="5" fill="#cfab59" />
+                    <rect x="25" y="34" width="8" height="20" fill="#cfab59" />
+                    <rect x="46" y="34" width="8" height="20" fill="#cfab59" />
+                    <rect x="67" y="34" width="8" height="20" fill="#cfab59" />
+                    <rect x="10" y="55" width="80" height="5" fill="#0b1a30" />
+                </svg>
+                <span class="logo-text mt-1">PILLAR BANK</span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0 shadow-none px-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Offcanvas Nav -->
+            <div class="offcanvas-lg offcanvas-end flex-grow-1" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel" style="width: 300px;">
+                <div class="offcanvas-header border-bottom px-4 pb-3">
+                    <h5 class="offcanvas-title logo-text mb-0" id="offcanvasNavbarLabel" style="font-size: 1.2rem;">
+                        PILLAR BANK</h5>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas"
+                        data-bs-target="#offcanvasNavbar" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body px-4 px-lg-0 py-4 py-lg-0 d-lg-flex flex-lg-row align-items-lg-center w-100">
+                    <ul class="navbar-nav mx-auto mb-4 mb-lg-0 fw-medium">
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="products-and-services.html">Products & Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#">Sustainability</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#">Media</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#">Careers</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="#">Hajj Savings</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+
+                    <!-- CTA Button -->
+                    <a href="#"
+                        class="btn btn-primary custom-btn-primary d-flex align-items-center justify-content-center">
+                        <svg class="me-2" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                            fill="#cfab59" stroke="#cfab59" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                        Internet Banking
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section position-relative">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active" data-bs-interval="5000">
+                    <!-- Placeholder background simulating the dark gradient overlay over an image -->
+                    <div class="hero-bg-overlay w-100 position-relative d-flex align-items-center"
+                        style="background: linear-gradient(90deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.8) 35%, rgba(0,0,0,0.2) 100%), url('assets/images/Slider 1.jfif') center/cover no-repeat;">
+                        <div class="container hero-content-container">
+                            <h1 class="hero-title">
+                                <span class="highlight">Empowering</span><br />
+                                <span class="text-white">Your Financial<br />Journey</span>
+                            </h1>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item" data-bs-interval="5000">
+                    <div class="hero-bg-overlay w-100 position-relative d-flex align-items-center"
+                        style="background: linear-gradient(90deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.8) 35%, rgba(0,0,0,0.2) 100%), url('assets/images/Slider 2.jfif') center/cover no-repeat;">
+                        <div class="container hero-content-container">
+                            <h1 class="hero-title">
+                                <span class="highlight">Pioneering</span><br />
+                                <span class="text-white">Your Wealth<br />Management</span>
+                            </h1>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item" data-bs-interval="5000">
+                    <div class="hero-bg-overlay w-100 position-relative d-flex align-items-center"
+                        style="background: linear-gradient(90deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.8) 35%, rgba(0,0,0,0.2) 100%), url('assets/images/Slider 3.jfif') center/cover no-repeat;">
+                        <div class="container hero-content-container">
+                            <h1 class="hero-title">
+                                <span class="highlight">Reliable</span><br />
+                                <span class="text-white">Banking For<br />Tomorrow</span>
+                            </h1>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev custom-carousel-control" type="button" data-bs-target="#heroCarousel"
+                data-bs-slide="prev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                    stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next custom-carousel-control" type="button" data-bs-target="#heroCarousel"
+                data-bs-slide="next">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                    stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- Quick Links Bar (Overlapping or right below) -->
+        <div class="quick-links-wrapper position-relative z-int-1">
+            <div class="container-fluid px-0">
+                <div
+                    class="quick-links-container bg-navy text-white d-flex justify-content-center align-items-center flex-wrap gap-4 py-4 px-3">
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 20h9"></path>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                            </svg>
+                        </div>
+                        <span>Open Account</span>
+                    </a>
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <span>Agent Banking</span>
+                    </a>
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span>Diaspora Banking</span>
+                    </a>
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                        </div>
+                        <span>SME Banking</span>
+                    </a>
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span>Contacts Us</span>
+                    </a>
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <span>Find a Branch</span>
+                    </a>
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                                <line x1="8" y1="6" x2="16" y2="6"></line>
+                                <line x1="16" y1="14" x2="16.01" y2="14"></line>
+                                <line x1="12" y1="14" x2="12.01" y2="14"></line>
+                                <line x1="8" y1="14" x2="8.01" y2="14"></line>
+                                <line x1="16" y1="18" x2="16.01" y2="18"></line>
+                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                                <line x1="8" y1="18" x2="8.01" y2="18"></line>
+                                <line x1="12" y1="10" x2="12.01" y2="10"></line>
+                                <line x1="8" y1="10" x2="8.01" y2="10"></line>
+                                <line x1="16" y1="10" x2="16.01" y2="10"></line>
+                            </svg>
+                        </div>
+                        <span>Loan Calculator</span>
+                    </a>
+
+                    <a href="#" class="quick-link-item text-center hover-link">
+                        <div class="quick-link-icon mb-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M2 12h20"></path>
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span>Sustainability</span>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section py-5 my-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Image Column -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image-wrapper">
+                        <!-- Placeholder using Unsplash mirroring the family/saving theme -->
+                        <img src="https://images.unsplash.com/photo-1579621970588-a35d0e7ab9b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Father and child saving money" class="img-fluid about-img shadow-sm w-100">
+                    </div>
+                </div>
+
+                <!-- Content Column -->
+                <div class="col-lg-6 ps-lg-5">
+                    <h2 class="about-title mb-4">Trust & Integrity<br>Focused</h2>
+                    <p class="about-text mb-4 text-muted">
+                        Founded on integrity and driven by excellence, our bank exists to empower financial growth. We
+                        provide dependable financial services designed to help our customers save, invest, and achieve
+                        their goals with confidence. Every transaction is handled with care. Every customer is valued.
+                    </p>
+                    <a href="#" class="btn btn-primary custom-btn-primary px-4 py-2">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="services-title text-dark-blue fw-bold mb-2">What We Offer You at Pillar Bank</h2>
+                <p class="services-subtitle mb-0">With Pillar Bank; you get exceptional financial and ethical banking
+                    services</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card p-4 h-100 bg-white d-flex hover-scale">
+                        <div
+                            class="service-icon-box me-4 flex-shrink-0 d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="service-card-title mb-3">Smart Banking for a Smarter Future</h4>
+                            <p class="service-card-text text-muted mb-4">Smart Banking for a Experience seamless
+                                financial services powered by innovation and technology. We combine security, speed, and
+                                simplicity to give you full control of your finances anytime, anywhere. Smarter Future.
+                            </p>
+                            <a href="#"
+                                class="service-read-more text-dark-blue fw-medium text-decoration-none hover-link">Read
+                                More ></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card p-4 h-100 bg-white d-flex hover-scale">
+                        <div
+                            class="service-icon-box me-4 flex-shrink-0 d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="service-card-title mb-3">Banking Services That Put You First</h4>
+                            <p class="service-card-text text-muted mb-4">Our services are created with your convenience
+                                and growth in mind. Whether you're managing daily transactions or planning for the
+                                future, we offer flexible, secure, and easy-to-use solutions to support every stage of
+                                your financial journey.</p>
+                            <a href="#"
+                                class="service-read-more text-dark-blue fw-medium text-decoration-none hover-link">Read
+                                More ></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card p-4 h-100 bg-white d-flex hover-scale">
+                        <div
+                            class="service-icon-box me-4 flex-shrink-0 d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 4H3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z">
+                                </path>
+                                <path d="M1 10h22"></path>
+                                <circle cx="12" cy="15" r="2"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="service-card-title mb-3">Finance What Matters Most</h4>
+                            <p class="service-card-text text-muted mb-4">Smart Banking for a Experience seamless
+                                financial services powered by innovation and technology. We combine security, speed, and
+                                simplicity to give you full control of your finances anytime, anywhere. Smarter Future
+                            </p>
+                            <a href="#"
+                                class="service-read-more text-dark-blue fw-medium text-decoration-none hover-link">Read
+                                More ></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card p-4 h-100 bg-white d-flex hover-scale">
+                        <div
+                            class="service-icon-box me-4 flex-shrink-0 d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 2v20"></path>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="service-card-title mb-3">Savings Account</h4>
+                            <p class="service-card-text text-muted mb-4">Open a flexible savings account designed to
+                                help you grow your money safely with competitive interest rates and easy access to your
+                                funds.</p>
+                            <a href="#"
+                                class="service-read-more text-dark-blue fw-medium text-decoration-none hover-link">Read
+                                More ></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card p-4 h-100 bg-white d-flex hover-scale">
+                        <div
+                            class="service-icon-box me-4 flex-shrink-0 d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="4" y="22" width="16" height="2"></rect>
+                                <path d="M12 2l10 8h-2v10H4V10H2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="service-card-title mb-3">Bank Anytime, Anywhere</h4>
+                            <p class="service-card-text text-muted mb-4">Manage your finances seamlessly through our
+                                secure mobile and online banking platforms — transfer funds, pay bills, and monitor
+                                transactions in real time.</p>
+                            <a href="#"
+                                class="service-read-more text-dark-blue fw-medium text-decoration-none hover-link">Read
+                                More ></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card p-4 h-100 bg-white d-flex hover-scale">
+                        <div
+                            class="service-icon-box me-4 flex-shrink-0 d-flex justify-content-center align-items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4 class="service-card-title mb-3">Grow Your Wealth with Confidence</h4>
+                            <p class="service-card-text text-muted mb-4">Explore smart investment opportunities designed
+                                to maximize returns while managing risk effectively with expert financial guidance.</p>
+                            <a href="#"
+                                class="service-read-more text-dark-blue fw-medium text-decoration-none hover-link">Read
+                                More ></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App CTA Section -->
+    <section class="app-cta-section position-relative pb-5 pt-0 pt-md-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 order-2 order-lg-1">
+                    <!-- Phone Mockup Image Placeholder -->
+                    <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Pillar Bank Mobile App" class="img-fluid app-mockup-img d-block mx-auto">
+                </div>
+                <div class="col-lg-7 order-1 order-lg-2 ps-lg-5 mb-5 mb-lg-0">
+                    <h2 class="app-cta-title mb-4">Stay Connected and<br>Enjoy Peace of Mind</h2>
+                    <p class="app-cta-text mb-4 text-dark fs-5">
+                        Download the Pillar Bank app from PillarBank and simplify your banking experience. Discover
+                        quick, simple and convenient way to take command of your bank account, on your mobile phone.
+                    </p>
+                    <div class="d-flex gap-3 store-buttons">
+                        <a href="#" class="store-btn shadow-sm hover-scale">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                                alt="Download on the App Store" height="48">
+                        </a>
+                        <a href="#" class="store-btn shadow-sm hover-scale">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                alt="Get it on Google Play" height="48">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Chat Icon Interactive -->
+        <div class="floating-contact-wrapper" style="bottom: 30px; right: 30px;">
+            <div class="floating-options d-flex flex-column gap-2 mb-3">
+                <a href="tel:+234915345880" class="floating-option-card d-flex align-items-center text-decoration-none shadow bg-white text-dark rounded-pill p-2 pe-3">
+                    <span class="bg-navy text-white rounded-circle d-flex align-items-center justify-content-center me-2" style="width: 40px; height: 40px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </span>
+                    <span class="fw-bold" style="font-size: 0.9rem;">Call Instant Access</span>
+                </a>
+                <a href="javascript:void(0)" class="floating-option-card d-flex align-items-center text-decoration-none shadow bg-white text-dark rounded-pill p-2 pe-3">
+                    <span class="bg-navy text-white rounded-circle d-flex align-items-center justify-content-center me-2" style="width: 40px; height: 40px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    </span>
+                    <span class="fw-bold" style="font-size: 0.9rem;">Live Chat Support</span>
+                </a>
+            </div>
+            <a href="javascript:void(0)" class="floating-chat-btn shadow-lg mt-auto text-decoration-none" style="align-self: flex-end;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    <line x1="9" y1="10" x2="15" y2="10"></line>
+                    <line x1="9" y1="14" x2="15" y2="14"></line>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section text-white pt-5">
+        <div class="container pt-4">
+            <div class="row gx-5">
+
+                <!-- Col 1: Logo & Info -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-logo mb-4">
+                        <svg width="60" height="40" viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 0 L10 25 L90 25 Z" fill="#ffffff" />
+                            <rect x="15" y="27" width="70" height="5" fill="#ffffff" />
+                            <rect x="25" y="34" width="8" height="20" fill="#ffffff" />
+                            <rect x="46" y="34" width="8" height="20" fill="#ffffff" />
+                            <rect x="67" y="34" width="8" height="20" fill="#ffffff" />
+                            <rect x="10" y="55" width="80" height="5" fill="#ffffff" />
+                        </svg>
+                        <span class="logo-text text-white d-block mt-2">PILLAR BANK</span>
+                    </div>
+
+                    <ul class="list-unstyled footer-contact-info">
+                        <li class="d-flex mb-3">
+                            <svg class="me-3 flex-shrink-0 mt-1" xmlns="http://www.w3.org/2000/svg" width="18"
+                                height="18" viewBox="0 0 24 24" fill="none" stroke="#cfab59" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span class="footer-text-muted">Ahmadu Bello Way, Ilorin, Kwara, State.</span>
+                        </li>
+                        <li class="d-flex mb-3">
+                            <svg class="me-3 flex-shrink-0 mt-1" xmlns="http://www.w3.org/2000/svg" width="18"
+                                height="18" viewBox="0 0 24 24" fill="none" stroke="#cfab59" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span class="footer-text-muted">info@group.com</span>
+                        </li>
+                        <li class="d-flex">
+                            <svg class="me-3 flex-shrink-0 mt-1" xmlns="http://www.w3.org/2000/svg" width="18"
+                                height="18" viewBox="0 0 24 24" fill="none" stroke="#cfab59" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                            <span class="footer-text-muted">Phone: +1 5599 55480 55<br>Whatsapp: +234 9153 458 80</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-heading position-relative pb-2 mb-4">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Find ATM</a></li>
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Quick Menu</a></li>
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Privacy Policy</a></li>
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Investors -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-heading position-relative pb-2 mb-4">Investors</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Pillar Investors Policy</a></li>
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Business Banking</a></li>
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Development Finance</a></li>
+                        <li class="mb-3"><a href="#" class="footer-link hover-link">Our Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Help -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-heading position-relative pb-2 mb-4">Help & Support</h5>
+                    <p class="footer-text-muted">Sign up today to receive firsthand information on our products and
+                        services.</p>
+                </div>
+
+                <!-- Col 5: Dial & Social -->
+                <div class="col-lg-3 col-md-12 mb-4 text-lg-end text-start position-relative">
+                    <div class="mb-4">
+                        <h5 class="quick-dial-title mb-1">Quick Dial</h5>
+                        <div class="quick-dial-number text-white fw-bold">*991#</div>
+                    </div>
+
+                    <div class="social-links d-flex gap-3 justify-content-lg-end justify-content-start mt-4">
+                        <a href="#"
+                            class="social-icon d-flex justify-content-center align-items-center hover-scale"><span
+                                class="text-white fw-bold">X</span></a>
+                        <a href="#" class="social-icon d-flex justify-content-center align-items-center hover-scale">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon d-flex justify-content-center align-items-center hover-scale">
+                            <span class="text-white fw-bold">@</span>
+                        </a>
+                        <a href="#" class="social-icon d-flex justify-content-center align-items-center hover-scale">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Back to top arrow -->
+                    <a href="#" class="back-to-top shadow d-flex justify-content-center align-items-center hover-scale">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="19" x2="12" y2="5"></line>
+                            <polyline points="5 12 12 5 19 12"></polyline>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom mt-5 pt-4 pb-4 border-top text-center footer-text-muted">
+                <p class="mb-0">&copy; Copyright Consulting. <span style="color: #cfab59;">All Right Reserved</span>
+                    Designed by Dre Babz Ui Tech</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
